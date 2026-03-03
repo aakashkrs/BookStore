@@ -1,0 +1,53 @@
+[
+  { "id": 1, "name": "Web Development Essentials", "title": "Introduction to Web Development", "price": 0, "category": "free", "branch": "Computer Science", "image": "../../public/book.webp" },
+  { "id": 2, "name": "JavaScript Basics", "title": "JavaScript Basics", "price": 0, "category": "free", "branch": "Computer Science", "image": "../../public/book.webp" },
+  { "id": 3, "name": "Mastering React", "title": "Mastering React", "price": 0, "category": "free", "branch": "IT", "image": "../../public/book.webp" },
+  { "id": 4, "name": "Node.js Handbook", "title": "Understanding Node.js", "price": 0, "category": "free", "branch": "Computer Science", "image": "../../public/book.webp" },
+  { "id": 5, "name": "Full-Stack Development Guide", "title": "Full-Stack Development Guide", "price": 0, "category": "free", "branch": "IT", "image": "../../public/book.webp" },
+  { "id": 6, "name": "HTML & CSS for Beginners", "title": "HTML & CSS for Beginners", "price": 0, "category": "free", "branch": "IT", "image": "../../public/book.webp" },
+  { "id": 7, "name": "Advanced JavaScript Concepts", "title": "Advanced JavaScript Concepts", "price": 0, "category": "free", "branch": "Computer Science", "image": "../../public/book.webp" },
+  { "id": 8, "name": "UI/UX Fundamentals", "title": "UI/UX Fundamentals", "price": 0, "category": "free", "branch": "AIDS", "image": "../../public/book.webp" },
+  { "id": 9, "name": "Database Essentials", "title": "Database Essentials", "price": 0, "category": "free", "branch": "Computer Science", "image": "../../public/book.webp" },
+  { "id": 10, "name": "APIs & Backend Development", "title": "APIs & Backend Development", "price": 0, "category": "free", "branch": "IT", "image": "../../public/book.webp" },
+
+  { "id": 11, "name": "Operating Systems Concepts", "title": "OS Fundamentals & Processes", "price": 599, "category": "paid", "branch": "Computer Science", "image": "../../public/book.webp" },
+  { "id": 12, "name": "Data Structures & Algorithms", "title": "DSA with C++", "price": 799, "category": "paid", "branch": "Computer Science", "image": "../../public/book.webp" },
+  { "id": 13, "name": "Computer Networks", "title": "Networking Essentials", "price": 499, "category": "paid", "branch": "Computer Science", "image": "../../public/book.webp" },
+  { "id": 14, "name": "Compiler Design", "title": "Parsing & Lexical Analysis", "price": 699, "category": "paid", "branch": "Computer Science", "image": "../../public/book.webp" },
+  { "id": 15, "name": "Database System Design", "title": "SQL, ER Models & Indexing", "price": 550, "category": "paid", "branch": "Computer Science", "image": "../../public/book.webp" },
+  { "id": 16, "name": "Artificial Intelligence", "title": "AI Basics & ML Concepts", "price": 799, "category": "paid", "branch": "AIDS", "image": "../../public/book.webp" },
+  { "id": 17, "name": "Machine Learning Mastery", "title": "Supervised & Unsupervised ML", "price": 899, "category": "paid", "branch": "AIDS", "image": "../../public/book.webp" },
+  { "id": 18, "name": "Deep Learning Essentials", "title": "Neural Networks & CNN/RNN", "price": 999, "category": "paid", "branch": "AIDS", "image": "../../public/book.webp" },
+  { "id": 19, "name": "Data Science Toolkit", "title": "Pandas, NumPy, Matplotlib", "price": 699, "category": "paid", "branch": "AIDS", "image": "../../public/book.webp" },
+  { "id": 20, "name": "Python Programming", "title": "Beginner to Advanced Python", "price": 599, "category": "paid", "branch": "IT", "image": "../../public/book.webp" },
+
+  { "id": 21, "name": "C Programming", "title": "Fundamentals of C Language", "price": 399, "category": "paid", "branch": "IT", "image": "../../public/book.webp" },
+  { "id": 22, "name": "C++ Masterclass", "title": "OOP & STL Explained", "price": 499, "category": "paid", "branch": "IT", "image": "../../public/book.webp" },
+  { "id": 23, "name": "Java Programming", "title": "Basics, OOP & Collections", "price": 599, "category": "paid", "branch": "IT", "image": "../../public/book.webp" },
+  { "id": 24, "name": "Cloud Computing", "title": "AWS, Azure & GCP Basics", "price": 799, "category": "paid", "branch": "Computer Science", "image": "../../public/book.webp" },
+  { "id": 25, "name": "Cyber Security Basics", "title": "Ethical Hacking & Security", "price": 899, "category": "paid", "branch": "Computer Science", "image": "../../public/book.webp" },
+
+  { "id": 26, "name": "Mechanical Engineering Design", "title": "Basics of Machine Design", "price": 750, "category": "paid", "branch": "Mechanical", "image": "../../public/book.webp" },
+  { "id": 27, "name": "Thermodynamics", "title": "Engineering Thermodynamics", "price": 599, "category": "paid", "branch": "Mechanical", "image": "../../public/book.webp" },
+  { "id": 28, "name": "Fluid Mechanics", "title": "Flow Dynamics & Bernoulli", "price": 699, "category": "paid", "branch": "Mechanical", "image": "../../public/book.webp" },
+  { "id": 29, "name": "Heat Transfer", "title": "Conduction, Convection & Radiation", "price": 550, "category": "paid", "branch": "Mechanical", "image": "../../public/book.webp" },
+  { "id": 30, "name": "Manufacturing Processes", "title": "Casting, Welding & Machining", "price": 650, "category": "paid", "branch": "Mechanical", "image": "../../public/book.webp" },
+
+  { "id": 31, "name": "Electronics Circuits", "title": "Basics of Electronic Components", "price": 450, "category": "paid", "branch": "Electronics", "image": "../../public/book.webp" },
+  { "id": 32, "name": "Digital Electronics", "title": "Logic Gates & Flip-Flops", "price": 499, "category": "paid", "branch": "Electronics", "image": "../../public/book.webp" },
+  { "id": 33, "name": "Microprocessors & Microcontrollers", "title": "8085, 8086, PIC, ARM", "price": 699, "category": "paid", "branch": "Electronics", "image": "../../public/book.webp" },
+  { "id": 34, "name": "Analog Electronics", "title": "BJT, FET & Op-Amps", "price": 550, "category": "paid", "branch": "Electronics", "image": "../../public/book.webp" },
+  { "id": 35, "name": "Embedded Systems", "title": "Real-Time OS & Hardware Control", "price": 850, "category": "paid", "branch": "Electronics", "image": "../../public/book.webp" },
+
+  { "id": 36, "name": "Big Data Analytics", "title": "Hadoop & Spark", "price": 950, "category": "paid", "branch": "AIDS", "image": "../../public/book.webp" },
+  { "id": 37, "name": "Data Mining Techniques", "title": "Clustering & Classification", "price": 850, "category": "paid", "branch": "AIDS", "image": "../../public/book.webp" },
+  { "id": 38, "name": "Neural Network Algorithms", "title": "ANN, Backpropagation, Optimizers", "price": 999, "category": "paid", "branch": "AIDS", "image": "../../public/book.webp" },
+  { "id": 39, "name": "Industrial Robotics", "title": "Robotic Kinematics & Automation", "price": 799, "category": "paid", "branch": "Mechanical", "image": "../../public/book.webp" },
+  { "id": 40, "name": "Mechatronics Engineering", "title": "Sensors, Actuators & PLC", "price": 699, "category": "paid", "branch": "Mechanical", "image": "../../public/book.webp" },
+
+  { "id": 41, "name": "Signals & Systems", "title": "Fourier, Laplace & Transforms", "price": 650, "category": "paid", "branch": "Electronics", "image": "../../public/book.webp" },
+  { "id": 42, "name": "Control Systems", "title": "PID, Stability & Modeling", "price": 699, "category": "paid", "branch": "Electronics", "image": "../../public/book.webp" },
+  { "id": 43, "name": "Software Engineering", "title": "Models, Testing & SDLC", "price": 599, "category": "paid", "branch": "IT", "image": "../../public/book.webp" },
+  { "id": 44, "name": "Mobile App Development", "title": "Android & Flutter Basics", "price": 799, "category": "paid", "branch": "IT", "image": "../../public/book.webp" },
+  { "id": 45, "name": "Web Security Handbook", "title": "OWASP, SSL, Firewalls", "price": 899, "category": "paid", "branch": "IT", "image": "../../public/book.webp" }
+]
